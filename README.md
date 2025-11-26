@@ -117,9 +117,6 @@ VGG-19 consists of **19 trainable layers**:
 DL_Project/
 │
 ├── vgg19-from-scratch.ipynb       # Main training notebook
-├── VGG19_Implementation_Guide.md   # Architecture details
-├── DataSetLink.txt                 # Dataset source
-├── ProjectRequirments.txt          # Assignment specifications
 │
 ├── models/
 │   └── vgg19_best_model.keras      # Best trained model
@@ -355,13 +352,13 @@ If you use this implementation, please cite the original VGG paper:
 
 ## 👥 Contributors
 
-**Project Team**: [Your Name/Team Name]
+**Project Team**: [Omar Elrfaay/4th year students]
 
 **Course**: Deep Learning (L.4 - First Term)
 
-**Institution**: [Your University]
+**Institution**: [Helwan University]
 
-**Academic Year**: 2024-2025
+**Academic Year**: 2025-2026
 
 ---
 
@@ -377,24 +374,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - **Kaggle** for hosting the dataset
 - **TensorFlow/Keras** team for the deep learning framework
 - Course instructors and TAs for guidance
-
----
-
-## 🔗 Related Work
-
-### Other Models in This Project
-
-1. **ResNet** - Transfer learning with pretrained weights
-2. **Inception V1 (GoogLeNet)** - Transfer learning approach
-3. **MobileNet/Vision Transformer** - Lightweight/modern architecture
-
-### Future Improvements
-
-- [ ] Implement ensemble method combining all 4 models
-- [ ] Add Grad-CAM visualization for interpretability
-- [ ] Deploy model as web API using FastAPI
-- [ ] Experiment with different optimizers (SGD with momentum)
-- [ ] Try mixed precision training for faster convergence
 
 ---
 
